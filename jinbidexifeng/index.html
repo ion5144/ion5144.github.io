@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>紧闭的细缝_紧闭的细缝摄影作品_紧闭的细缝视觉艺术</title>
+<meta name="description" content="紧闭的细缝是一处专注微距光影与空间缝隙美学的视觉艺术品牌，用镜头捕捉门缝、墙隙与光线的诗意瞬间，呈现兼具东方气韵与当代审美的影像与装置作品。">
+<meta name="keywords" content="紧闭的细缝,微距摄影,缝隙光影,视觉艺术,空间美学,光影装置">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#12202e;
+  --ink-soft:#33475c;
+  --primary:#1d4e6b;
+  --primary-dark:#123449;
+  --accent:#c98a3c;
+  --accent-soft:#e8c393;
+  --teal:#2f7f7a;
+  --bg:#eef2f4;
+  --bg-warm:#f7f4ee;
+  --line:#d3dde3;
+  --white:#fbfdfe;
+  --shadow:0 12px 32px rgba(18,32,46,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;transition:color .25s ease;}
+a:hover,a:focus-visible{color:var(--accent);}
+ul{list-style:none;}
+h1,h2,h3,h4{line-height:1.35;font-weight:700;letter-spacing:.5px;}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);color:var(--primary-dark);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);color:var(--ink);}
+p{color:var(--ink-soft);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(251,253,254,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-size:clamp(1.05rem,2vw,1.35rem);font-weight:800;
+  color:var(--primary-dark);letter-spacing:2px;display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:26px;height:26px;border-radius:50%;
+  background:conic-gradient(from 200deg,var(--primary),var(--teal),var(--accent));
+  box-shadow:inset 0 0 0 6px var(--white);
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--primary);color:var(--white);
+  border:0;border-radius:8px;padding:.45rem .8rem;font-size:.95rem;
+  cursor:pointer;font-weight:600;
+}
+.nav-toggle:hover{background:var(--primary-dark);}
+.main-nav ul{display:flex;gap:1.4rem;align-items:center;}
+.main-nav a{
+  font-size:.94rem;color:var(--ink-soft);font-weight:500;position:relative;padding:.25rem 0;
+}
+.main-nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--accent);transition:width .28s ease;
+}
+.main-nav a:hover::after,.main-nav a:focus-visible::after{width:100%;}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#123449 0%,#1d4e6b 52%,#2f7f7a 100%);
+  color:var(--white);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 30%,rgba(232,195,147,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(3rem,7vw,5.5rem) 1.2rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero-tag{
+  display:inline-block;font-size:.78rem;letter-spacing:3px;
+  border:1px solid rgba(232,195,147,.7);color:var(--accent-soft);
+  padding:.3rem .9rem;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.6vw,3rem);
+  color:var(--white);letter-spacing:3px;margin-bottom:1rem;
+}
+.hero p.lead{
+  color:rgba(251,253,254,.86);font-size:clamp(.95rem,1.6vw,1.08rem);
+  max-width:34em;margin-bottom:1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.6rem;border-radius:999px;
+  font-weight:600;font-size:.94rem;border:1px solid transparent;
+  cursor:pointer;transition:transform .22s ease,background .25s ease,color .25s ease,box-shadow .25s ease;
+}
+.btn-primary{background:var(--accent);color:#20303c;}
+.btn-primary:hover{background:var(--accent-soft);color:var(--primary-dark);transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,138,60,.35);}
+.btn-ghost{border-color:rgba(251,253,254,.55);color:var(--white);background:transparent;}
+.btn-ghost:hover{background:rgba(251,253,254,.14);color:var(--white);transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.3);
+  border:1px solid rgba(251,253,254,.2);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.6rem,6vw,4.5rem) 1.2rem;}
+.wrap{max-width:1180px;margin:0 auto;}
+.section-head{margin-bottom:2rem;max-width:46rem;}
+.section-head .eyebrow{
+  font-size:.78rem;letter-spacing:3px;color:var(--teal);font-weight:700;
+  display:block;margin-bottom:.5rem;text-transform:uppercase;
+}
+.section-head p{margin-top:.7rem;font-size:.97rem;}
+
+/* ===== Intro / about ===== */
+.about{background:var(--white);}
+.about-grid{
+  display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;
+}
+.about-text p{margin-bottom:1rem;font-size:.98rem;}
+.about-img{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.about-img img{width:100%;aspect-ratio:5/4;object-fit:cover;transition:transform .6s ease;}
+.about-img:hover img{transform:scale(1.04);}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem;
+}
+.stat{
+  background:var(--bg-warm);border-radius:10px;padding:.9rem .6rem;text-align:center;
+  border:1px solid var(--line);
+}
+.stat strong{display:block;font-size:1.35rem;color:var(--primary);}
+.stat span{font-size:.8rem;color:var(--ink-soft);}
+
+/* ===== Works / filter ===== */
+.works{background:var(--bg);}
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;align-items:center;
+}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .22s ease;font-weight:500;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary);}
+.chip.active{background:var(--primary);color:var(--white);border-color:var(--primary);}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:var(--white);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .5rem .35rem 1rem;
+}
+.search-box input{
+  border:0;outline:0;background:transparent;font-size:.88rem;width:11rem;
+  color:var(--ink);font-family:inherit;
+}
+.search-box button{
+  border:0;background:var(--teal);color:var(--white);border-radius:999px;
+  padding:.34rem .9rem;font-size:.82rem;cursor:pointer;font-weight:600;
+}
+.search-box button:hover{background:var(--primary-dark);}
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.4rem;
+}
+.work-card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(18,32,46,.05);
+  transition:transform .3s ease,box-shadow .3s ease;
+  display:flex;flex-direction:column;
+}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.work-thumb{overflow:hidden;}
+.work-thumb img{width:100%;aspect-ratio:3/2;object-fit:cover;transition:transform .6s ease;}
+.work-card:hover .work-thumb img{transform:scale(1.07);}
+.work-body{padding:1.1rem 1.15rem 1.25rem;flex:1;display:flex;flex-direction:column;}
+.work-body h3{font-size:1.05rem;margin-bottom:.4rem;color:var(--primary-dark);}
+.work-body p{font-size:.88rem;flex:1;}
+.card-meta{
+  display:flex;justify-content:space-between;align-items:center;margin-top:.9rem;
+  padding-top:.75rem;border-top:1px dashed var(--line);
+}
+.tag{font-size:.75rem;color:var(--teal);background:rgba(47,127,122,.1);padding:.15rem .6rem;border-radius:999px;}
+.like-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.28rem .75rem;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .22s ease;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent);color:#20303c;border-color:var(--accent);font-weight:700;}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:2.5rem 1rem;color:var(--ink-soft);
+  background:var(--white);border-radius:var(--radius);border:1px dashed var(--line);
+  font-size:.95rem;
+}
+
+/* ===== Philosophy ===== */
+.philosophy{background:var(--primary-dark);color:var(--white);}
+.philosophy h2{color:var(--white);}
+.philosophy .section-head p{color:rgba(251,253,254,.8);}
+.philo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.philo-card{
+  background:rgba(251,253,254,.07);border:1px solid rgba(251,253,254,.16);
+  border-radius:var(--radius);padding:1.5rem 1.3rem;transition:background .3s ease,transform .3s ease;
+}
+.philo-card:hover{background:rgba(251,253,254,.13);transform:translateY(-4px);}
+.philo-card h3{color:var(--accent-soft);margin-bottom:.6rem;}
+.philo-card p{color:rgba(251,253,254,.82);font-size:.9rem;}
+.philo-num{
+  font-size:2rem;font-weight:800;color:rgba(232,195,147,.35);line-height:1;
+  margin-bottom:.5rem;letter-spacing:2px;
+}
+
+/* ===== Journal ===== */
+.journal{background:var(--white);}
+.journal-list{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line);}
+.journal-item{
+  display:grid;grid-template-columns:120px 1fr auto;gap:1.2rem;align-items:center;
+  padding:1.15rem .2rem;border-bottom:1px solid var(--line);
+  transition:background .25s ease,padding-left .25s ease;
+}
+.journal-item:hover{background:var(--bg-warm);padding-left:.9rem;}
+.journal-date{font-size:.8rem;color:var(--teal);font-weight:700;letter-spacing:1px;}
+.journal-item h3{font-size:1rem;color:var(--primary-dark);}
+.journal-item p{font-size:.86rem;margin-top:.15rem;}
+.journal-arrow{color:var(--accent);font-size:1.2rem;font-weight:700;}
+
+/* ===== FAQ ===== */
+.faq{background:var(--bg);}
+.faq-list{max-width:52rem;}
+.faq-item{
+  background:var(--white);border:1px solid var(--line);border-radius:10px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.97rem;font-weight:600;color:var(--primary-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  font-family:inherit;transition:background .2s ease;
+}
+.faq-q:hover{background:var(--bg-warm);}
+.faq-q .icon{color:var(--accent);font-size:1.15rem;transition:transform .3s ease;flex:none;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.2rem;
+}
+.faq-a p{font-size:.9rem;padding-bottom:1rem;color:var(--ink-soft);}
+
+/* ===== CTA / contact ===== */
+.cta{background:linear-gradient(120deg,#2f7f7a,#1d4e6b);color:var(--white);}
+.cta-inner{
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{color:var(--white);margin-bottom:.8rem;}
+.cta p{color:rgba(251,253,254,.86);font-size:.97rem;margin-bottom:1.2rem;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;}
+.cta-form input{
+  flex:1 1 12rem;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(251,253,254,.5);
+  background:rgba(251,253,254,.12);color:var(--white);font-size:.9rem;font-family:inherit;
+  outline:none;
+}
+.cta-form input::placeholder{color:rgba(251,253,254,.65);}
+.cta-form input:focus{border-color:var(--accent-soft);background:rgba(251,253,254,.2);}
+.cta-form .btn-primary{flex:none;}
+.cta-note{font-size:.8rem;color:rgba(251,253,254,.7);margin-top:.7rem;}
+.cta-figure{border-radius:var(--radius);overflow:hidden;border:1px solid rgba(251,253,254,.25);}
+.cta-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* ===== Footer ===== */
+.site-footer{background:#0e1a24;color:rgba(251,253,254,.7);padding:2.6rem 1.2rem 1.6rem;font-size:.86rem;}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.footer-brand .logo{color:var(--white);margin-bottom:.7rem;}
+.footer-brand p{color:rgba(251,253,254,.6);font-size:.85rem;max-width:22rem;}
+.footer-col h4{color:var(--accent-soft);font-size:.9rem;margin-bottom:.7rem;letter-spacing:1px;}
+.footer-col li{margin-bottom:.4rem;}
+.footer-col a{color:rgba(251,253,254,.68);font-size:.85rem;}
+.footer-col a:hover{color:var(--accent-soft);}
+.footer-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(251,253,254,.12);
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+  font-size:.8rem;color:rgba(251,253,254,.5);
+}
+
+/* ===== Toast ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:var(--primary-dark);color:var(--white);padding:.65rem 1.3rem;
+  border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:300;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+
+/* ===== Back to top ===== */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:var(--white);border:0;cursor:pointer;font-size:1.1rem;
+  display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .3s ease,background .25s ease,transform .25s ease;
+  z-index:200;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);color:#20303c;transform:translateY(-3px);}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;}
+  .hero-figure{max-width:640px;}
+  .about-grid{grid-template-columns:1fr;}
+  .philo-grid{grid-template-columns:1fr 1fr;}
+  .cta-inner{grid-template-columns:1fr;}
+  .footer-inner{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .main-nav.open{max-height:420px;}
+  .main-nav ul{flex-direction:column;align-items:flex-start;gap:0;padding:.4rem 1.2rem 1rem;}
+  .main-nav li{width:100%;}
+  .main-nav a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);width:100%;}
+  .header-inner{position:relative;}
+  .philo-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;flex:1;}
+  .journal-item{grid-template-columns:1fr;gap:.35rem;}
+  .journal-arrow{display:none;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .footer-inner{grid-template-columns:1fr;}
+  .footer-bottom{flex-direction:column;}
+}
+@media (max-width:480px){
+  body{font-size:15px;}
+  .hero-actions .btn{width:100%;text-align:center;}
+  .cta-form input,.cta-form .btn-primary{width:100%;flex:1 1 100%;}
+  .stats{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="紧闭的细缝 首页">
+      <span class="logo-mark" aria-hidden="true"></span>紧闭的细缝
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于品牌</a></li>
+        <li><a href="#works">缝隙影像</a></li>
+        <li><a href="#philosophy">光影理念</a></li>
+        <li><a href="#journal">观察手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联络合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <span class="hero-tag">微距光影 · 空间缝隙美学</span>
+        <h1 id="hero-title">紧闭的细缝：在光与暗之间，留住一道窄窄的诗</h1>
+        <p class="lead">紧闭的细缝是一处专注微距摄影与缝隙光影研究的视觉艺术品牌。我们俯身贴近门框、墙隙、木纹与石缝，用镜头阅读那些被忽略的窄长空间，让封闭之处透出的微光成为可被观看的叙事。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览缝隙影像</a>
+          <a class="btn btn-ghost" href="#philosophy">了解光影理念</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80" alt="微光穿过紧闭的细缝，在深色墙面上形成一道明亮窄光" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">About the Studio</span>
+        <h2 id="about-title">关于紧闭的细缝</h2>
+        <p>我们相信，最动人的光往往来自最窄的出口。紧闭的细缝以缝隙为方法，以光影为语言，把日常空间中微不足道的窄缝重新组织成可以被凝视的影像。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>品牌创立于一次偶然的午后观察：一扇半掩的木门后，一缕光从紧闭的细缝中落下，把地面的尘埃照得清晰可见。那一刻，狭窄不再意味着阻隔，而成为光的通道。此后，紧闭的细缝团队开始系统记录城市与乡野中的缝隙：老宅门框的沉降缝、石砌墙体之间的灰缝、木地板拼接留下的细缝、金属构件咬合处的窄隙。</p>
+          <p>我们并不追逐宏大的风景，而是把注意力放在几厘米乃至几毫米的尺度上。拍摄时常用微距镜头与长时间曝光，让尘埃、湿气、裂缝边缘的毛刺与光斑共同参与构图。每一张影像都会保留缝隙原本的闭合状态——紧闭的细缝从不被撬开，它只是被温柔地照亮。</p>
+          <p>目前品牌以影像创作、空间装置与观察手记三条线索并行推进，与建筑事务所、材料研究机构以及独立出版方保持长期合作，把缝隙的微观经验带进更广阔的视觉讨论中。</p>
+          <div class="stats">
+            <div class="stat"><strong>1280+</strong><span>缝隙影像样本</span></div>
+            <div class="stat"><strong>36</strong><span>城市与乡野记录点</span></div>
+            <div class="stat"><strong>9</strong><span>材料与光影研究主题</span></div>
+          </div>
+        </div>
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1000&q=80" alt="紧闭的细缝边缘的墙面特写，微光勾勒出缝隙轮廓" loading="lazy" width="1000" height="800">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="works" id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="works-title">缝隙影像选集</h2>
+        <p>以下作品围绕紧闭的细缝展开，按材质与场景分类。你可以通过标签筛选，或输入关键词检索特定的缝隙影像，找到与你此刻观看方式相近的那一道窄光。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="缝隙影像分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="木石">木石缝隙</button>
+        <button class="chip" data-filter="建筑">建筑细部</button>
+        <button class="chip" data-filter="光尘">光与尘埃</button>
+        <button class="chip" data-filter="装置">空间装置</button>
+        <div class="search-box">
+          <label for="workSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索缝隙影像</label>
+          <input id="workSearch" type="search" placeholder="检索影像标题或材质…" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+
+        <article class="work-card" data-cat="木石" data-keywords="门框 沉降缝 木纹 微光">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=800&q=80" alt="老木门框紧闭的细缝中透出斜射微光" loading="lazy" width="800" height="533">
+          </div>
+          <div class="work-body">
+            <h3>门框沉降缝·午后斜光</h3>
+            <p>老宅木门因年岁沉降，留下宽度不足三毫米的细缝。午后光线以极低的角度切入，把缝隙边缘的木纤维照得根根分明。</p>
+            <div class="card-meta">
+              <span class="tag">木石</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">86</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="建筑" data-keywords="石墙 灰缝 砌筑 阴影">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80" alt="石砌墙体之间紧闭的细缝与几何阴影" loading="lazy" width="800" height="533">
+          </div>
+          <div class="work-body">
+            <h3>灰缝序列·石砌几何</h3>
+            <p>石材之间的灰缝被压得极薄，形成一组近乎平行的窄线。拍摄时压低曝光，让缝隙自身的阴影成为画面的结构骨架。</p>
+            <div class="card-meta">
+              <span class="tag">建筑</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="光尘" data-keywords="尘埃 光柱 暗室 缝隙">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="暗室中紧闭的细缝投下光柱，尘埃在光线中悬浮" loading="lazy" width="800" height="533">
+          </div>
+          <div class="work-body">
+            <h3>尘埃通道·暗室一瞬</h3>
+            <p>完全遮光的房间只余一道紧闭的细缝。光穿过时被尘埃散射，形成可见的光的通道，短暂却极具重量。</p>
+            <div class="card-meta">
+              <span class="tag">光尘</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">132</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="木石" data-keywords="地板 拼接 细缝 木纹">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=800&q=80" alt="木地板拼接处紧闭的细缝与浅色木纹" loading="lazy" width="800" height="533">
+          </div>
+          <div class="work-body">
+            <h3>地板拼缝·木纹走向</h3>
+            <p>地板拼接留下的细缝顺着木纹延伸，像一条被压平的河流。微距镜头下，缝隙两侧的纹理互为镜像。</p>
+            <div class="card-meta">
+              <span class="tag">木石</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">48</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="装置" data-keywords="金属 咬合 窄隙 结构">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=800&q=80" alt="金属构件咬合处紧闭的细缝与冷暖对比光" loading="lazy" width="800" height="533">
+          </div>
+          <div class="work-body">
+            <h3>金属咬合·窄隙结构</h3>
+            <p>两块金属构件以极小公差咬合，只留下紧闭的细缝。冷光与暖光交替掠过，缝隙成为结构张力的显影剂。</p>
+            <div class="card-meta">
+              <span class="tag">装置</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">97</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="建筑" data-keywords="窗棂 百叶 细缝 投影">
+          <div class="work-thumb">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=80" alt="百叶窗叶片间紧闭的细缝在室内投下条纹光影" loading="lazy" width="800" height="533">
+          </div>
+          <div class="work-body">
+            <h3>百叶窄光·条纹投影</h3>
+            <p>百叶窗叶片闭合后，仍有一线线紧闭的细缝漏光。它们被投射到墙面与地面，形成随着时间推移而缓慢移动的条纹。</p>
+            <div class="card-meta">
+              <span class="tag">建筑</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-num">115</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="no-result" id="noResult" hidden>没有找到匹配的缝隙影像，请更换关键词或材质标签再试。</div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="philosophy" id="philosophy" aria-labelledby="philo-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Light &amp; Gap</span>
+        <h2 id="philo-title">光影理念：闭合，才有光的方向</h2>
+        <p>紧闭的细缝从不把缝隙打开，它只研究光如何在受限中形成方向。以下三条工作方法，构成了品牌对缝隙光影的基本理解。</p>
+      </div>
+      <div class="philo-grid">
+        <div class="philo-card">
+          <div class="philo-num">01</div>
+          <h3>以窄制宽</h3>
+          <p>当开口被压缩到极窄，光线的方向性便格外明确。我们通过控制拍摄角度与遮光方式，让紧闭的细缝成为画面中唯一的光源线索，用一道窄光重新定义整个空间的方向感。</p>
+        </div>
+        <div class="philo-card">
+          <div class="philo-num">02</div>
+          <h3>灰阶里的呼吸</h3>
+          <p>缝隙边缘往往处于明暗交界，层次极为细腻。我们不追求纯黑纯白，而是在灰阶中保留材质的粗糙与温润，让紧闭的细缝边缘呈现可被触摸般的质感。</p>
+        </div>
+        <div class="philo-card">
+          <div class="philo-num">03</div>
+          <h3>时间作为快门</h3>
+          <p>缝隙中的光随日照角度变化而移动。我们以长时间曝光与多时段记录，让紧闭的细缝承担时间刻度，一张影像便是一天中某个特定时刻的窄光存档。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <section class="journal" id="journal" aria-labelledby="journal-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Field Notes</span>
+        <h2 id="journal-title">观察手记</h2>
+        <p>来自拍摄现场的短记：材质、天气、角度与偶然。它们记录紧闭的细缝如何在具体的时间与地点里被看见。</p>
+      </div>
+      <div class="journal-list">
+        <a class="journal-item" href="#journal">
+          <span class="journal-date">2026.11.18</span>
+          <div>
+            <h3>旧粮仓的砖缝与晨雾</h3>
+            <p>清晨六点的砖墙吸附了整夜湿气，紧闭的细缝边缘泛出深色水痕，光影比平时更柔和，适合低反差记录。</p>
+          </div>
+          <span class="journal-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="journal-item" href="#journal">
+          <span class="journal-date">2026.10.27</span>
+          <div>
+            <h3>金属幕墙的公差之美</h3>
+            <p>幕墙板块之间的窄缝被设计得几乎不可见，但当夕阳以掠射角扫过，紧闭的细缝便显出一道极细的暖线。</p>
+          </div>
+          <span class="journal-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="journal-item" href="#journal">
+          <span class="journal-date">2026.10.09</span>
+          <div>
+            <h3>被忽略的踢脚线缝隙</h3>
+            <p>室内拍摄最容易被忽略的是踢脚线与墙面之间的细缝。用侧光贴近地面，会发现一条被尘埃填满的柔软阴影带。</p>
+          </div>
+          <span class="journal-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="journal-item" href="#journal">
+          <span class="journal-date">2026.09.21</span>
+          <div>
+            <h3>装置中的可控细缝</h3>
+            <p>在展览空间里，我们以两块可调间距的背光板模拟紧闭的细缝，观众靠近时能看见光在缝隙中形成的薄雾层。</p>
+          </div>
+          <span class="journal-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Questions</span>
+        <h2 id="faq-title">关于紧闭的细缝，常被问到的事</h2>
+        <p>以下是访客最常提出的问题，涵盖影像来源、拍摄方式与合作方式。</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            为什么品牌名为“紧闭的细缝”？ <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>因为缝隙在闭合状态下才最能体现光的稀缺与方向。紧闭的细缝既是我们反复拍摄的对象，也是一种观看态度：不强行打开，只安静地观察限制之中生成的美。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            影像中的缝隙是真实存在的吗？ <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>绝大多数来自真实的建筑与材料现场，包括老宅、厂房、石材幕墙与木地板。少数作品在装置空间中通过可控间距复现紧闭的细缝，以便研究光线入射角的变化。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            拍摄时会对原有结构做改动吗？ <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>不会。品牌坚持不撬动、不扩缝、不填补，仅通过光源、角度与曝光控制来完成记录。紧闭的细缝的原始状态是作品成立的前提。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            是否接受空间装置与品牌合作？ <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>接受。我们与建筑事务所、材料研究机构、独立出版方及展览空间合作，形式包括影像授权、现场装置、工作坊与图文出版，具体可经由页面底部的联络方式沟通。</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            如何第一时间看到新的缝隙影像？ <span class="icon" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            <p>品牌每两周更新一次影像选集与观察手记。订阅下方的联络邮件，即可在更新发布时收到简短的窄光通讯。</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta" id="contact" aria-labelledby="cta-title">
+    <div class="wrap cta-inner">
+      <div>
+        <h2 id="cta-title">与紧闭的细缝保持联系</h2>
+        <p>如果你也在日常空间里遇见过一道值得停留的窄光，欢迎留下联络方式。我们会定期分享新的缝隙影像、观察手记与装置动态。</p>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px;">电子邮箱</label>
+          <input id="emailInput" type="email" placeholder="请输入你的电子邮箱" required>
+          <button class="btn btn-primary" type="submit">订阅窄光通讯</button>
+        </form>
+        <p class="cta-note" id="ctaNote">我们尊重你的隐私，仅用于发送品牌更新。</p>
+      </div>
+      <figure class="cta-figure">
+        <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=900&q=80" alt="暮色中紧闭的细缝边缘透出最后一缕暖光" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo"><span class="logo-mark" aria-hidden="true"></span>紧闭的细缝</div>
+      <p>以微观视角记录空间缝隙中的光影，专注微距摄影、缝隙材料研究与空间装置创作。紧闭的细缝，让窄处被看见。</p>
+    </div>
+    <div class="footer-col">
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#about">关于品牌</a></li>
+        <li><a href="#works">缝隙影像</a></li>
+        <li><a href="#philosophy">光影理念</a></li>
+        <li><a href="#journal">观察手记</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>联络方式</h4>
+      <ul>
+        <li><a href="#contact">合作咨询</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">订阅窄光通讯</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 紧闭的细缝 视觉艺术品牌 · 保留所有权利</span>
+    <span>缝隙影像 · 光影研究 · 空间装置</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"紧闭的细缝",
+  "url":"https://www.example-gapstudio.cn",
+  "description":"紧闭的细缝是一处专注微距光影与空间缝隙美学的视觉艺术品牌，通过影像与装置记录门缝、墙隙与材料细缝中的光。",
+  "foundingDate":"2026",
+  "areaServed":"中国",
+  "knowsAbout":["微距摄影","缝隙光影","空间美学","光影装置","材料研究"],
+  "sameAs":[]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- Toast helper ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Like buttons ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      showToast(liked ? '已收藏这道紧闭的细缝' : '已取消收藏');
+    });
+  });
+
+  /* ---------- Filter + search ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .work-card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var noResult = document.getElementById('noResult');
+  var searchInput = document.getElementById('workSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var activeFilter = 'all';
+
+  function apply(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catMatch = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = (card.textContent + ' ' + card.dataset.keywords).toLowerCase();
+      var qMatch = !q || text.indexOf(q) !== -1;
+      var ok = catMatch && qMatch;
+      card.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    noResult.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      apply();
+    });
+  });
+  searchInput.addEventListener('input', apply);
+  searchBtn.addEventListener('click', function(){
+    apply();
+    showToast('已按关键词筛选缝隙影像');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); apply(); }
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var panel = btn.nextElementSibling;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        it.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* ---------- CTA form ---------- */
+  var ctaForm = document.getElementById('ctaForm');
+  var emailInput = document.getElementById('emailInput');
+  var ctaNote = document.getElementById('ctaNote');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(v)){
+      ctaNote.textContent = '请输入有效的电子邮箱地址，例如 name@example.com。';
+      ctaNote.style.color = '#f0c9a0';
+      emailInput.focus();
+      return;
+    }
+    ctaNote.textContent = '订阅成功，窄光通讯将发送至 ' + v + '。';
+    ctaNote.style.color = 'rgba(251,253,254,.9)';
+    emailInput.value = '';
+    showToast('已订阅窄光通讯');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中文_中文学什么怎么学_规范中文写作与表达</title>
+<meta name="description" content="中文学习与实践平台，系统讲解中文写作、母语表达、规范表达与语感训练，提供中文训练方法、真实案例与语句精修示例，帮助读者把中文写得清楚、准确、有温度。">
+<meta name="keywords" content="中文,中文写作,中文表达,规范中文,语感训练,中文学习">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="中文_中文学什么怎么学_规范中文写作与表达">
+<meta property="og:description" content="系统讲解中文写作、表达与语感训练，帮助你写出清楚、准确、有温度的中文。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://www.zhongwen-shijian.cn/">
+<style>
+:root{
+  --primary:#1f4e79;
+  --primary-2:#2f6fa8;
+  --accent:#c9873a;
+  --accent-2:#e8b56a;
+  --ink:#1a222c;
+  --ink-2:#3d4a5a;
+  --muted:#66748a;
+  --line:#dde4ec;
+  --bg:#f4f7fb;
+  --bg-2:#eaf0f7;
+  --card:#ffffff;
+  --ok:#2f7d5b;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,78,121,.09);
+  --shadow-2:0 14px 38px rgba(31,78,121,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(1rem,.96rem + .18vw,1.06rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--primary);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:3px;border-radius:6px;}
+h1,h2,h3,h4{line-height:1.32;margin:0 0 .6em;font-weight:700;letter-spacing:.2px;}
+h2{font-size:clamp(1.45rem,1.2rem + 1vw,2rem);}
+h3{font-size:clamp(1.12rem,.98rem + .5vw,1.35rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:99;}
+.skip:focus{left:8px;top:8px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .25s ease;
+}
+.site-header.scrolled{box-shadow:var(--shadow);}
+.hd-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.12em;color:var(--primary);
+  display:inline-flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;flex:0 0 34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--primary),var(--primary-2));
+  color:#fff;font-size:1.05rem;letter-spacing:0;display:grid;place-items:center;
+  font-weight:700;
+}
+.logo:hover{text-decoration:none;color:var(--accent);}
+.nav{margin-left:auto;}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.5rem .72rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:var(--bg-2);color:var(--primary);text-decoration:none;}
+.nav a.active{color:var(--primary);background:var(--bg-2);font-weight:700;}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--primary);color:#fff;border:none;
+  border-radius:10px;padding:.5rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:hover{background:var(--primary-2);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(150deg,#16324f 0%,#1f4e79 45%,#2f6fa8 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 50% 50%,rgba(232,181,106,.32),transparent 62%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.6vw,3.1rem);margin-bottom:.5em;}
+.hero .lead{font-size:clamp(1rem,.95rem + .35vw,1.16rem);color:#dce7f4;max-width:34em;}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.28);color:#f0f5fb;border-radius:999px;
+  padding:.28rem .85rem;font-size:.83rem;letter-spacing:.06em;margin-bottom:1rem;
+}
+.badge i{width:7px;height:7px;border-radius:50%;background:var(--accent-2);display:block;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:11px;font-weight:600;
+  font-size:.97rem;border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#1a1206;}
+.btn-primary:hover{background:var(--accent-2);color:#241804;text-decoration:none;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.45);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.2);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-2);
+  border:4px solid rgba(255,255,255,.16);
+}
+.hero-figure figcaption{font-size:.82rem;color:#c9d8e8;padding:.55rem .8rem;background:rgba(0,0,0,.22);}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;max-width:520px;}
+.hero-stats div{background:rgba(255,255,255,.1);border-radius:12px;padding:.7rem .8rem;}
+.hero-stats b{display:block;font-size:1.32rem;color:var(--accent-2);}
+.hero-stats span{font-size:.82rem;color:#d6e2ef;}
+
+/* generic section */
+.section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.section-alt{background:var(--bg-2);}
+.sec-head{max-width:52em;margin-bottom:2rem;}
+.sec-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.83rem;letter-spacing:.18em;
+  text-transform:uppercase;display:block;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--muted);margin:0;}
+
+/* cards */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-2);border-color:#c2d3e6;}
+.card .thumb{aspect-ratio:16/10;overflow:hidden;background:var(--bg-2);}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;}
+.card-body h3{margin-bottom:.45rem;}
+.card-body p{color:var(--ink-2);font-size:.95rem;margin:0 0 .9rem;}
+.tag{
+  display:inline-block;font-size:.76rem;letter-spacing:.05em;padding:.15rem .6rem;
+  border-radius:999px;background:var(--bg-2);color:var(--primary);font-weight:600;margin-bottom:.6rem;
+}
+.meta{font-size:.83rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap;}
+
+/* article list */
+.list{display:grid;gap:1rem;}
+.item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.2rem;display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s;
+}
+.item:hover{border-color:#c2d3e6;box-shadow:var(--shadow);}
+.item h3{font-size:1.05rem;margin:0 0 .3rem;}
+.item p{margin:0;color:var(--muted);font-size:.92rem;}
+.item-foot{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.6rem;}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--primary-2);color:var(--primary);}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600;}
+.search-box{display:flex;gap:.5rem;margin-bottom:1.2rem;}
+.search-box input{
+  flex:1;padding:.65rem 1rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--primary-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,168,.16);}
+.search-box button{
+  background:var(--primary);color:#fff;border:none;border-radius:11px;padding:.65rem 1.2rem;
+  cursor:pointer;font-size:.95rem;font-family:inherit;
+}
+.search-box button:hover{background:var(--primary-2);}
+.empty-note{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);background:#fff;}
+.empty-note.show{display:block;}
+
+/* actions */
+.act{
+  display:inline-flex;align-items:center;gap:.38rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.86rem;
+  color:var(--ink-2);cursor:pointer;transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--primary-2);color:var(--primary);}
+.act.liked{background:#fdf2e4;border-color:var(--accent);color:#8a5610;font-weight:600;}
+.act.saved{background:#e8f1ea;border-color:var(--ok);color:var(--ok);font-weight:600;}
+.act svg{width:15px;height:15px;fill:currentColor;}
+
+/* timeline / steps */
+.steps{display:grid;gap:1.1rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem 1.2rem 1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:-.02rem;top:1.15rem;
+  width:34px;height:34px;border-radius:10px;background:var(--primary);color:#fff;
+  display:grid;place-items:center;font-weight:700;font-size:.95rem;
+}
+.step-inner{padding-left:3rem;}
+.step h3{margin-bottom:.35rem;}
+.step p{margin:0;color:var(--ink-2);font-size:.95rem;}
+
+/* faq */
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.2rem 1.2rem;margin-bottom:.8rem;transition:border-color .2s;
+}
+.faq details:hover{border-color:#c2d3e6;}
+.faq summary{
+  cursor:pointer;padding:.9rem 0;font-weight:600;color:var(--ink);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--primary);font-weight:700;font-size:1.05rem;transition:transform .2s;}
+.faq details[open] summary::after{content:"－";}
+.faq details p{color:var(--ink-2);font-size:.95rem;padding-bottom:.9rem;margin:0;}
+
+/* about / profile split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem;}
+.fact-list li{padding-left:1.6rem;position:relative;color:var(--ink-2);font-size:.96rem;}
+.fact-list li::before{
+  content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border-radius:50%;
+  background:var(--accent);
+}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(135deg,#1f4e79,#2f6fa8);color:#fff;
+  padding:clamp(2.2rem,5vw,3.4rem) 0;
+}
+.quote-band blockquote{
+  margin:0;max-width:44em;font-size:clamp(1.1rem,1rem + .9vw,1.6rem);
+  line-height:1.65;font-weight:500;
+}
+.quote-band cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;color:#c9d8e8;letter-spacing:.05em;}
+
+/* footer */
+.site-footer{background:#132a42;color:#c4d3e3;padding:2.6rem 0 1.4rem;margin-top:0;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem;letter-spacing:.06em;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#bcd0e4;font-size:.92rem;}
+.site-footer a:hover{color:var(--accent-2);}
+.foot-brand p{font-size:.92rem;color:#a9bdd2;max-width:24em;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#93a9c0;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#132a42;color:#fff;padding:.7rem 1.3rem;border-radius:12px;
+  font-size:.92rem;box-shadow:var(--shadow-2);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-back{
+  position:fixed;inset:0;background:rgba(15,30,48,.6);display:none;
+  place-items:center;padding:1.2rem;z-index:180;
+}
+.modal-back.show{display:grid;}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:var(--shadow-2);max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0;}
+.modal .close{
+  background:var(--bg-2);border:none;color:var(--ink-2);border-radius:9px;
+  padding:.5rem 1rem;cursor:pointer;font-family:inherit;font-size:.92rem;margin-top:.8rem;
+}
+.modal .close:hover{background:var(--primary);color:#fff;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:none;cursor:pointer;font-size:1.05rem;
+  box-shadow:var(--shadow-2);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--accent);transform:translateY(-3px);}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+}
+@media (max-width:768px){
+  .menu-btn{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 4vw 1rem;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.1rem;}
+  .nav a{padding:.7rem .6rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .item{grid-template-columns:1fr;}
+  .hero-stats{grid-template-columns:1fr;max-width:none;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hd-inner{flex-wrap:wrap;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="wrap hd-inner">
+    <a class="logo" href="#top" aria-label="中文首页">
+      <span class="mark" aria-hidden="true">中</span>中文
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">栏目概览</a></li>
+        <li><a href="#topics">中文主题</a></li>
+        <li><a href="#method">学习方法</a></li>
+        <li><a href="#cases">实战例析</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="badge"><i></i>母语表达 · 规范写作 · 语感养成</span>
+        <h1>把中文写清楚，是一个可以练出来的能力</h1>
+        <p class="lead">中文不是天赋测试，而是一套可以拆解、可以训练、可以复盘的工具。我们从词句的准确性开始，走过段落结构与语气分寸，最终回到那些让人愿意读完的文章——这一路都算在中文的功夫里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#method">查看五步训练法</a>
+          <a class="btn btn-ghost" href="#cases">阅读实战例析</a>
+        </div>
+        <div class="hero-stats" aria-label="平台数据概览">
+          <div><b>128</b><span>篇精修例析</span></div>
+          <div><b>9年</b><span>持续内容更新</span></div>
+          <div><b>4.8万</b><span>位读者订阅</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1200&q=70" alt="书桌上摊开的中文手写稿与钢笔，用于中文写作训练" loading="eager" width="1200" height="800">
+        <figcaption>中文训练的第一步：把想法在纸上写完整。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Overview</span>
+        <h2>栏目概览：中文学习真正要解决的四件事</h2>
+        <p>多数人在中文上的困扰，其实都可以归到四个具体问题上。把问题说清楚，训练才有靶子。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" alt="打开的书页与批注便签，展示中文语句修改过程" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">准确性</span>
+            <h3>词用对了，句子才站得住</h3>
+            <p>中文里含义相近的词差别常常在搭配与场合上，比如“交流”与“沟通”的对象不同，“显著”与“明显”的语气不同。每天挑三组易混词做替换练习，是成本最低的进步方式。</p>
+            <p class="meta"><span>更新于 2026-11</span><span>阅读约 4 分钟</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=900&q=70" alt="笔记本上排列整齐的中文段落提纲，体现结构表达" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">条理性</span>
+            <h3>结构是给读者的一条路径</h3>
+            <p>一句话说一件事，一段话只说一个意思，是中文段落最基本也最难的自律。读者顺着你的路径往前走，不需要反复回头确认“这段在讲什么”。</p>
+            <p class="meta"><span>更新于 2026-10</span><span>阅读约 5 分钟</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=900&q=70" alt="安静的写作角落与台灯，用于中文语气与语感练习" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">分寸感</span>
+            <h3>同一句中文，语气决定被接受的方式</h3>
+            <p>“建议你再看看”与“建议你再核对一遍”，后者更具体也更少摩擦。分寸不是客套，是把对方需要的确定信息交到对方手里。</p>
+            <p class="meta"><span>更新于 2026-11</span><span>阅读约 3 分钟</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1471107340929-a87cd0f5b5f3?auto=format&fit=crop&w=900&q=70" alt="书架上整齐的中文读本与笔记，代表阅读理解训练" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">可读性</span>
+            <h3>让读者读得下去，是中文的礼貌</h3>
+            <p>长句不是问题，长句里塞进三层修饰才是问题。把“由于考虑到实际情况的复杂程度”，改成“情况比较杂”，读者的负担立刻减半，意思并没有少。</p>
+            <p class="meta"><span>更新于 2026-09</span><span>阅读约 4 分钟</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=900&q=70" alt="桌上散落的中文手稿与红笔批改痕迹" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">规范性</span>
+            <h3>规范中文是效率的约定</h3>
+            <p>标点、数字用法、异形词、专名书写，这些规则看起来琐碎，却让同一篇中文在不同读者眼里保持同一个样子。约定统一，理解成本才会下降。</p>
+            <p class="meta"><span>更新于 2026-10</span><span>阅读约 4 分钟</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="翻开的纸质书上密集的中文文字，呈现文章的节奏感" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">节奏感</span>
+            <h3>句子长短交替，文字才有呼吸</h3>
+            <p>连续五句都是二十字以上的长句，读者会窒息；连续五句都是短句，读者会觉得零碎。长短交替、张弛有度，是中文写作里最直观的美感来源。</p>
+            <p class="meta"><span>更新于 2026-08</span><span>阅读约 3 分钟</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Topics</span>
+        <h2>中文主题文章：可按标签筛选与搜索</h2>
+        <p>输入词语，或点击标签，查看相应的中文学习文章。筛选结果会即时显示，帮助你把注意力放在最需要的那一类问题上。</p>
+      </div>
+
+      <div class="search-box">
+        <label for="topicSearch" style="position:absolute;left:-9999px;">搜索中文文章</label>
+        <input type="search" id="topicSearch" placeholder="输入关键词，例如：标点、段落、公文、改写……" autocomplete="off">
+        <button type="button" id="searchGo">搜索</button>
+      </div>
+
+      <div class="filters" id="tagFilters" role="group" aria-label="标签筛选">
+        <button class="chip active" data-tag="all">全部</button>
+        <button class="chip" data-tag="词句">词句</button>
+        <button class="chip" data-tag="结构">结构</button>
+        <button class="chip" data-tag="规范">规范</button>
+        <button class="chip" data-tag="表达">表达</button>
+        <button class="chip" data-tag="语感">语感</button>
+      </div>
+
+      <div class="list" id="articleList">
+        <article class="item" data-tags="词句 语感" data-title="易混词速查：十组常被写错的搭配">
+          <div>
+            <h3>易混词速查：十组常被写错的搭配</h3>
+            <p>“截止”与“截至”、“制定”与“制订”、“反映”与“反应”，这些词在中文里的分工其实很清晰。本文用替换对比的方式，一次把这十组讲透。</p>
+            <div class="item-foot">
+              <span class="tag">词句</span>
+              <button class="act" data-like aria-label="点赞">赞 <b class="num">42</b></button>
+              <button class="act" data-save aria-label="收藏">收藏</button>
+            </div>
+          </div>
+          <span class="meta">2026-11-18</span>
+        </article>
+
+        <article class="item" data-tags="结构 规范" data-title="段落三步法：一句结论、两句支撑、一句收束">
+          <div>
+            <h3>段落三步法：一句结论、两句支撑、一句收束</h3>
+            <p>这是中文议论性段落最稳定的骨架。掌握之后，写报告、写说明、写观点文都能快速成段，也便于别人一眼抓住你的主张。</p>
+            <div class="item-foot">
+              <span class="tag">结构</span>
+              <button class="act" data-like aria-label="点赞">赞 <b class="num">67</b></button>
+              <button class="act" data-save aria-label="收藏">收藏</button>
+            </div>
+          </div>
+          <span class="meta">2026-11-02</span>
+        </article>
+
+        <article class="item" data-tags="规范 表达" data-title="标点不只是停顿：中文标点的六个高频误区">
+          <div>
+            <h3>标点不只是停顿：中文标点的六个高频误区</h3>
+            <p>书名号与引号混用、破折号写成双短横、括号内外标点乱放……标点在中文里承担语义分级的功能，写对了，读者才能读到你的重音。</p>
+            <div class="item-foot">
+              <span class="tag">规范</span>
+              <button class="act" data-like aria-label="点赞">赞 <b class="num">55</b></button>
+              <button class="act" data-save aria-label="收藏">收藏</button>
+            </div>
+          </div>
+          <span class="meta">2026-10-21</span>
+        </article>
+
+        <article class="item" data-tags="表达 语感" data-title="把客套话改成人话：中文里的具体化训练">
+          <div>
+            <h3>把客套话改成人话：中文里的具体化训练</h3>
+            <p>“相关工作请尽快处理”不如“请在周三前回复附件中的三项数据”。具体化的中文更有力量，也更少引起误会与返工。</p>
+            <div class="item-foot">
+              <span class="tag">表达</span>
+              <button class="act" data-like aria-label="点赞">赞 <b class="num">38</b></button>
+              <button class="act" data-save aria-label="收藏">收藏</button>
+            </div>
+          </div>
+          <span class="meta">2026-10-09</span>
+        </article>
+
+        <article class="item" data-tags="词句 表达" data-title="删掉这些词，你的中文立刻轻了三分之一">
+          <div>
+            <h3>删掉这些词，你的中文立刻轻了三分之一</h3>
+            <p>“进行”“加以”“相关方面”“进一步”，这些词本身没错，但它们常被用来填充空位。删掉之后，句子的骨头反而更清楚。</p>
+            <div class="item-foot">
+              <span class="tag">词句</span>
+              <button class="act" data-like aria-label="点赞">赞 <b class="num">81</b></button>
+              <button class="act" data-save aria-label="收藏">收藏</button>
+            </div>
+          </div>
+          <span class="meta">2026-09-27</span>
+        </article>
+
+        <article class="item" data-tags="语感 结构" data-title="朗读五分钟：用耳朵检查中文的节奏">
+          <div>
+            <h3>朗读五分钟：用耳朵检查中文的节奏</h3>
+            <p>眼睛会骗人，耳朵不会。凡是读起来需要换气两次的句子，对读者来说都偏长；凡是读起来别扭的地方，多半是搭配出了问题。</p>
+            <div class="item-foot">
+              <span class="tag">语感</span>
+              <button class="act" data-like aria-label="点赞">赞 <b class="num">46</b></button>
+              <button class="act" data-save aria-label="收藏">收藏</button>
+            </div>
+          </div>
+          <span class="meta">2026-09-12</span>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的中文文章，试试更短的关键词，或者切换标签。</p>
+    </div>
+  </section>
+
+  <section class="section" id="method">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Method</span>
+        <h2>中文五步训练法：从读得懂到写得出</h2>
+        <p>训练中文不需要大块时间，需要的是稳定的顺序。以下五步可以每天循环一次，每次二十分钟左右。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="step-inner">
+          <h3>第一步：抄写一段你真正喜欢的中文</h3>
+          <p>抄写不是惩罚，而是让手替眼睛再检查一遍。选一段你读起来舒服的文字，逐字抄下，注意它的换行、它的停顿、它用逗号和句号的位置。很多长期写中文的人，靠这个动作养住了对语言的直觉。</p>
+        </div></div>
+        <div class="step"><div class="step-inner">
+          <h3>第二步：拆出一句，把长句切成短句</h3>
+          <p>把找到的那段里最长的一句单独拿出来，尝试切成两到三句。切开之后，你会发现有些修饰其实是多余的，有些信息顺序反了。这就是中文修改最核心的动作。</p>
+        </div></div>
+        <div class="step"><div class="step-inner">
+          <h3>第三步：用自己的话复述，然后对比</h3>
+          <p>合上原文，用你自己的中文把刚才的意思说一遍，再打开对比。差异之处就是你的表达习惯与更好写法之间的距离。记录下来，每周回看一次，进步会非常明显。</p>
+        </div></div>
+        <div class="step"><div class="step-inner">
+          <h3>第四步：写一百五十字，只讲一件事</h3>
+          <p>限制字数会强迫你做取舍。明确要求“只讲一件事”，能训练你判断什么该留、什么该删。写完之后自己读一遍，凡是需要读第二遍才懂的句子，都改掉。</p>
+        </div></div>
+        <div class="step"><div class="step-inner">
+          <h3>第五步：隔一天再读，做最后一轮删改</h3>
+          <p>刚写完时人是自洽的，隔一天再看，问题会自己浮出来。这一轮不必大改，只做删减：删掉重复、删掉空话、删掉不必要的形容词，文章通常会更稳。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band">
+    <div class="wrap">
+      <blockquote>
+        中文写作的本质，不是展示词汇量，而是替读者节省时间。你每删掉一个多余的字，读者就少一次停顿。
+        <cite>—— 中文编辑部 · 写作手记</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section class="section" id="cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Cases</span>
+        <h2>实战例析：三组中文语句的诊断与改写</h2>
+        <p>下面这些句子来自真实的写作场景，涉及通知、说明与观点表达。诊断意见与改写方向一并给出，方便对照练习。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1516534775068-ba3e7458af70?auto=format&fit=crop&w=900&q=70" alt="打印文件上用笔标注的中文修改意见，展示语句诊断" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">通知类</span>
+            <h3>原文：请各部门结合实际工作情况，进一步做好相关工作的落实。</h3>
+            <p>这句中文几乎全是抽象词，“结合实际”“进一步”“相关工作”三个词叠加，读者拿不到任何可执行的信息。改写方向：明确对象、明确动作、明确时限。改写后——“请各部门在12月10日前提交本学科的课程调整表。”句子的分量立刻回来了。</p>
+            <p class="meta"><span>诊断要点：抽象词堆叠</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32?auto=format&fit=crop&w=900&q=70" alt="书页上被划线的中文长句，体现语句精简与删改" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">说明类</span>
+            <h3>原文：由于考虑到目前情况比较复杂并且涉及多个方面，因此我们决定暂时不采取行动。</h3>
+            <p>问题在于把“因为”和“由于”重复使用，且“情况比较复杂并且涉及多个方面”没有提供新信息。中文里，因果连词选一个就够了。改写后——“情况涉及多个方面，我们暂不行动，待方案明确后再推进。”三十七个字压到二十八字，意思反而更清楚。</p>
+            <p class="meta"><span>诊断要点：因果重复与冗余</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=70" alt="摊开的笔记本与中文手写段落，用于观点表达练习" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">观点类</span>
+            <h3>原文：我觉得这个做法不太合适，可能还需要再斟酌一下。</h3>
+            <p>中文里表达异议最容易滑向模糊，而模糊的建议对讨论没有帮助。改写方向是把“不适合”的原因说出来。改写后——“这个做法会增加两次往返，我建议先在小范围内试行一周。”既保留了余地，也提供了可讨论的具体方案。</p>
+            <p class="meta"><span>诊断要点：让步过度、缺少理由</span></p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=900&q=70" alt="图书馆书架与读者，代表规范中文阅读与积累" width="900" height="600" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">综合类</span>
+            <h3>改写之后的共同规律</h3>
+            <p>三组例析背后其实是同一个原则：中文的每个实词都应该承担信息，连词和副词只在必要时出现。当你写完一段话，试着删去所有副词再看一遍，如果意思没变，说明它们只是噪音。</p>
+            <p class="meta"><span>建议练习：每周三句</span></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于中文学习的常见疑问</h2>
+        <p>点击问题即可展开回答。这里收录的都是读者问得最多的中文表达问题。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>中文写作需要背很多词汇和成语吗？</summary>
+          <p>不需要大量背诵。对中文写作来说，精准使用一千个常见词，价值远高于模糊使用五千个词。先把高频词的搭配和语境摸清楚，成语作为调味，而不是主力。</p>
+        </details>
+        <details>
+          <summary>“的地得”总是用错怎么办？</summary>
+          <p>记住三个位置：定语后“的”，状语后“地”，补语前“得”。如果一时拿不准，可以把句子缩到最短再判断，比如“快（地）跑”中“跑”是动作，“快”修饰动作，用“地”。多次练习后会形成条件反射。</p>
+        </details>
+        <details>
+          <summary>中文长句一定要拆开吗？</summary>
+          <p>不一定。长句适合表达层层推进的关系，前提是结构清晰、层次可辨。判断标准很简单：读一遍是否需要用手指定位。如果需要，就拆；如果顺畅，保留也无妨。</p>
+        </details>
+        <details>
+          <summary>语感真的可以后天训练出来吗？</summary>
+          <p>可以。语感的本质是大量正确输入的沉淀。每天的抄写、朗读与改写，就是在给大脑建立中文的“熟悉度”。三个月后回头读自己早期的文字，差异会非常直观。</p>
+        </details>
+        <details>
+          <summary>日常记录也能提升中文吗？</summary>
+          <p>能，但要加上一个动作：写完隔天重读一遍。记录是原料，重读是加工。只要完成这一次回看，日常记录就变成有效的中文训练，而不是单纯的流水账。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow" style="color:var(--accent);font-weight:700;letter-spacing:.18em;font-size:.83rem;">About</span>
+        <h2>关于中文：我们做的是把母语讲清楚</h2>
+        <p>中文是一个长期更新的中文写作与表达平台。我们相信，母语能力不需要玄学解释，它由一组可拆解的动作组成：读得准、改得动、讲得清、写得稳。平台的每篇文章、每个例析，都围绕这四个动作展开。</p>
+        <p>编辑团队由编辑、教师与写作者组成，审稿标准只有一条：这句话能不能让读者一次读明白。凡是不符合这条的，一律退回修改，包括我们自己的文章。</p>
+        <ul class="fact-list">
+          <li>内容方向：中文写作训练、规范表达、语句诊断、语感养成</li>
+          <li>更新节奏：每周两篇精修例析，每月一次专题复盘</li>
+          <li>审稿标准：一次读明白；抽象词需给出具体所指</li>
+          <li>读者服务：可提交你的句子，我们给出改写建议</li>
+        </ul>
+        <div class="hero-actions" style="margin-top:1.5rem;">
+          <button class="btn btn-primary" type="button" id="openSubmit">投递你的句子</button>
+          <button class="btn btn-primary" type="button" id="copyLink" style="background:var(--primary);color:#fff;">复制本页链接</button>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1000&q=70" alt="编辑部成员在桌前讨论中文稿件修改意见" width="1000" height="700" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>中文</h4>
+        <p>一个专注母语表达与规范中文写作的学习平台，帮助读者把中文写得清楚、准确、有温度。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#intro">栏目概览</a></li>
+          <li><a href="#topics">中文主题</a></li>
+          <li><a href="#method">学习方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#cases">实战例析</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#about">关于我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#about">投递句子</a></li>
+          <li><a href="#topics">文章检索</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 中文 · 母语表达与规范写作</span>
+      <span>关键词：中文 · 中文写作 · 规范表达 · 语感训练</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="to-top-wrap">
+  <button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="modal-back" id="modalBack" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投递你的中文句子</h3>
+    <p>把你拿不准的句子发给我们，编辑会在下一期例析中给出诊断与改写建议。为便于学习参考，请尽可能说明使用场景，例如通知、说明或观点表达。</p>
+    <p style="color:var(--muted);font-size:.9rem;">提交入口：sentences@zhongwen-shijian.cn　｜　工作日 48 小时内回复</p>
+    <button class="close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"中文",
+      "url":"https://www.zhongwen-shijian.cn/",
+      "inLanguage":"zh-CN",
+      "description":"中文学习与实践平台，系统讲解中文写作、母语表达、规范表达与语感训练。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.zhongwen-shijian.cn/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"中文编辑部",
+      "url":"https://www.zhongwen-shijian.cn/",
+      "description":"专注中文规范写作与母语表达训练的内容平台。",
+      "foundingDate":"2017"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  // 头部滚动阴影
+  var header = document.querySelector('.site-header');
+  window.addEventListener('scroll', function(){
+    header.classList.toggle('scrolled', window.scrollY > 8);
+    toTop.classList.toggle('show', window.scrollY > 520);
+  });
+
+  // 搜索 + 标签筛选
+  var list = document.getElementById('articleList');
+  var items = Array.prototype.slice.call(list.querySelectorAll('.item'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#tagFilters .chip'));
+  var searchInput = document.getElementById('topicSearch');
+  var searchGo = document.getElementById('searchGo');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(item){
+      var tags = item.getAttribute('data-tags') || '';
+      var title = (item.getAttribute('data-title') || '') + ' ' + item.textContent;
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var kwOk = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var ok = tagOk && kwOk;
+      item.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchGo.addEventListener('click', applyFilter);
+
+  // 点赞和收藏
+  list.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.hasAttribute('data-like')){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '已赞 ' : '赞 ';
+      toast(liked ? '已点赞，感谢你的认可' : '已取消点赞');
+    }
+    if(btn.hasAttribute('data-save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      toast(saved ? '已收藏这篇文章，可在下次阅读时查看' : '已取消收藏');
+    }
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        toast('复制未成功，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制，可以分享给朋友了'); }
+      catch(err){ toast('复制未成功，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 弹窗
+  var modalBack = document.getElementById('modalBack');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    modalBack.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalBack.classList.remove('show');
+  });
+  modalBack.addEventListener('click', function(e){
+    if(e.target === modalBack) modalBack.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modalBack.classList.contains('show')){
+      modalBack.classList.remove('show');
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 当前导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = -1;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  });
+})();
+</script>
+</body>
+</html>

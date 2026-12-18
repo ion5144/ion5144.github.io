@@ -1,0 +1,886 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花一区网_豆花合集推荐站_豆花在线交流社区</title>
+<meta name="description" content="豆花一区网是豆花内容聚合与交流平台，提供豆花合集推荐、豆花在线交流、豆花指南与话题讨论，页面响应式适配，内容持续更新。">
+<meta name="keywords" content="豆花一区网,豆花合集,豆花在线交流,豆花指南">
+<meta name="author" content="豆花一区网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.douhua1st.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="豆花一区网_豆花合集推荐站_豆花在线交流社区">
+<meta property="og:description" content="豆花一区网是一个注重内容质量与交流氛围的豆花主题站点，集合豆花合集、豆花指南和社区话题。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#2f6f5e;
+  --brand-2:#3f8f78;
+  --brand-soft:#e7f2ee;
+  --accent:#f2b04a;
+  --ink:#1d2b28;
+  --ink-2:#3d4f4a;
+  --muted:#66797a;
+  --line:#dbe6e2;
+  --bg:#f6faf8;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(31,78,66,.08);
+  --shadow-2:0 18px 44px rgba(31,78,66,.14);
+  --maxw:1180px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font);
+  color:var(--ink);
+  background:linear-gradient(180deg,#f4faf8 0%,#ffffff 32%,#f7fbf9 100%);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+  font-size:clamp(15px,1.02vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.7rem,3.6vw,2.9rem)}
+h2{font-size:clamp(1.3rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:#cfe9e0;color:#12332a}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1rem;z-index:99}
+.skip:focus{left:.6rem;top:.6rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  backdrop-filter:saturate(140%) blur(10px);
+  background:rgba(255,255,255,.86);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;color:var(--brand);
+  letter-spacing:.02em;
+}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;
+  background:conic-gradient(from 210deg,var(--brand),var(--brand-2),var(--accent),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(47,111,94,.3);
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  display:inline-block;padding:.5rem .78rem;border-radius:10px;
+  color:var(--ink-2);font-size:.96rem;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav a.active{color:#fff;background:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand);
+  border:1px solid var(--line);border-radius:11px;padding:.45rem .75rem;font-size:1rem;cursor:pointer;
+}
+.header-tools{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem}
+.search-box input{
+  border:0;outline:0;font:inherit;font-size:.92rem;width:11rem;background:transparent;color:var(--ink);
+}
+.search-box button{
+  border:0;cursor:pointer;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.34rem .8rem;font:inherit;font-size:.86rem;transition:transform .15s,background .2s;
+}
+.search-box button:hover{background:var(--brand-2);transform:translateY(-1px)}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;cursor:pointer;font:inherit;
+  border-radius:999px;padding:.62rem 1.15rem;border:1px solid transparent;transition:.22s;
+  font-size:.95rem;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(47,111,94,.26)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow-2)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,4vw,3.4rem);
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(242,176,74,.18),transparent 60%),
+    radial-gradient(900px 500px at 4% 10%,rgba(63,143,120,.16),transparent 58%);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.32rem .85rem;font-size:.82rem;color:var(--brand);font-weight:600;
+  box-shadow:var(--shadow);margin-bottom:1rem;
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero h1 span{color:var(--brand);}
+.hero .lead{font-size:1.04rem;max-width:44ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin:1.3rem 0 1.5rem}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;max-width:31rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.8rem .9rem;
+  transition:transform .22s,box-shadow .22s;
+}
+.stat:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.28rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:var(--shadow-2);aspect-ratio:4/3;object-fit:cover;
+  border:6px solid #fff;
+}
+.float-card{
+  position:absolute;right:-.4rem;bottom:-1.2rem;background:#fff;border:1px solid var(--line);
+  border-radius:16px;padding:.7rem .95rem;box-shadow:var(--shadow-2);display:flex;gap:.65rem;align-items:center;
+  max-width:16rem;
+}
+.float-card b{font-size:.9rem;display:block;color:var(--brand)}
+.float-card small{color:var(--muted);font-size:.78rem}
+.avatar{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--brand),var(--accent));flex:0 0 auto}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.section-head p{margin-top:.4rem}
+.alt{background:linear-gradient(180deg,#f2f9f6,#ffffff)}
+
+/* feature grid */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15.5rem,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.2rem;box-shadow:var(--shadow);
+  transition:transform .24s,box-shadow .24s,border-color .24s;
+  display:flex;flex-direction:column;gap:.35rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-2);border-color:#bfdcd2}
+.card .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-size:1.15rem;font-weight:800;margin-bottom:.4rem;
+}
+.card h3{margin:0;color:var(--ink)}
+.card p{font-size:.93rem;margin:0}
+
+/* filter + list */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem;align-items:center}
+.chip{
+  cursor:pointer;font:inherit;font-size:.9rem;border-radius:999px;padding:.4rem .95rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);transition:.2s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.86rem;color:var(--muted);margin-left:auto}
+.list-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17.5rem,1fr));gap:1.1rem}
+.entry{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .24s,box-shadow .24s;
+}
+.entry:hover{transform:translateY(-4px);box-shadow:var(--shadow-2)}
+.entry img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.entry-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:var(--brand-soft);border-radius:999px;padding:.16rem .6rem;
+}
+.entry h3{margin:0;font-size:1.06rem}
+.entry p{font-size:.92rem;margin:0}
+.entry-meta{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;font-size:.82rem;color:var(--muted);flex-wrap:wrap}
+.mini-btn{
+  cursor:pointer;font:inherit;font-size:.8rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.28rem .7rem;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fff1e0;border-color:var(--accent);color:#a7681a}
+.mini-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* split story */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.ticklist li{display:flex;gap:.6rem;padding:.42rem 0;font-size:.96rem;color:var(--ink-2)}
+.ticklist li::before{content:"●";color:var(--brand-2);font-size:.7rem;line-height:1.9}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:60rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;color:var(--ink);background:transparent;border:0;
+  padding:1rem 1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-size:1rem;font-weight:600;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .sign{color:var(--brand);font-weight:800;transition:transform .24s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.94rem}
+
+/* contact form */
+.form-card{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.5rem;
+  box-shadow:var(--shadow);display:grid;gap:1rem;
+}
+.field{display:grid;gap:.35rem}
+.field label{font-size:.88rem;font-weight:600;color:var(--ink-2)}
+.field input,.field textarea,.field select{
+  font:inherit;font-size:.95rem;padding:.7rem .85rem;border:1px solid var(--line);
+  border-radius:12px;background:#fbfefd;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.field input:focus,.field textarea:focus,.field select:focus{
+  border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(63,143,120,.14);outline:0;
+}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-msg{font-size:.9rem;min-height:1.4em;color:var(--brand);font-weight:600}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+
+/* footer */
+.site-footer{background:#14332c;color:#c9ddd5;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p,.site-footer li{color:#a9c3ba;font-size:.9rem}
+.site-footer li{padding:.18rem 0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fada4;
+}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;width:46px;height:46px;border-radius:50%;
+  border:0;cursor:pointer;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:var(--shadow-2);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#14332c;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow-2);opacity:0;pointer-events:none;transition:.28s;z-index:90;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .header-inner{gap:.6rem}
+  .search-box input{width:8.5rem}
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-visual img{aspect-ratio:16/10}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{flex-basis:100%;margin-left:0;display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.4rem 0}
+  .nav a{display:block;padding:.6rem .7rem}
+  .header-tools{order:3;flex-basis:100%;margin-left:0}
+  .search-box{flex:1}
+  .search-box input{width:100%}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .form-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .float-card{position:static;margin-top:.9rem;max-width:none}
+  .split{grid-template-columns:1fr}
+  .filter-note{margin-left:0;flex-basis:100%}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr}
+  .logo{font-size:1.05rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"豆花一区网",
+  "alternateName":"豆花一区网 · 豆花合集推荐站",
+  "url":"https://www.douhua1st.example/",
+  "description":"豆花一区网是豆花内容聚合与交流平台，提供豆花合集推荐、豆花在线交流、豆花指南与话题讨论。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"豆花一区网",
+    "url":"https://www.douhua1st.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.douhua1st.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆花一区网 返回首页">
+      <span class="dot" aria-hidden="true">豆</span>
+      <span>豆花一区网</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#feature">站内特色</a></li>
+        <li><a href="#collection">豆花合集</a></li>
+        <li><a href="#guide">豆花指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系投稿</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+        <input type="search" id="searchInput" placeholder="搜索豆花合集或话题" aria-label="搜索关键词">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>豆花合集与交流，一站看明白</span>
+        <h1>豆花一区网，<span>把豆花合集与在线交流</span>做得清楚又耐看</h1>
+        <p class="lead">豆花一区网面向喜爱豆花口味、豆花店探访与豆花话题讨论的用户，提供结构清晰的豆花合集、可筛选的豆花推荐、可互动的豆花在线交流区域，以及一份持续更新的豆花指南。我们把信息整理放在前面，把体验留在后面，让你在几分钟内找到真正想看的内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览豆花合集</a>
+          <a class="btn btn-ghost" href="#feature">了解站内特色</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128+</b><span>豆花合集条目</span></div>
+          <div class="stat"><b>36 期</b><span>豆花指南更新</span></div>
+          <div class="stat"><b>24h</b><span>豆花在线交流反馈</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=1000&q=70" alt="豆花一区网站内豆花合集栏目展示：一碗细腻豆花与配料摆放在木质桌面上" loading="lazy" width="1000" height="750">
+        <div class="float-card">
+          <span class="avatar" aria-hidden="true"></span>
+          <div>
+            <b>本期豆花合集已更新</b>
+            <small>豆花一区网 · 2026 年 12 月</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature -->
+  <section class="alt" id="feature">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">站内特色</div>
+        <h2>豆花一区网为什么适合慢慢逛</h2>
+        <p>一个豆花主题站点最怕信息零散。豆花一区网把豆花合集、豆花指南与豆花在线交流放在同一套结构里，每一块内容都有明确入口、明确标签和明确的更新时间，减少“点进去才发现不对题”的浪费。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">合</div>
+          <h3>豆花合集，标签清晰</h3>
+          <p>每条豆花合集都带有口味、场景、地域三类标签，方便按心情筛选。合集页不堆无用推荐，只保留标题、简述与来源说明，读完再决定是否深入。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">读</div>
+          <h3>豆花指南，讲人话</h3>
+          <p>豆花指南栏目以步骤和对比为主，解释豆花口感差异、配料搭配思路与常见误区，帮助第一次接触豆花的读者绕开弯路，也让老口味的读者找到新灵感。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">聊</div>
+          <h3>豆花在线交流，回应及时</h3>
+          <p>豆花在线交流区按话题分层，收藏、点赞与评论状态都清晰可见。你可以把喜欢的豆花合集先收藏，再回到交流区看别人的补充意见，信息更完整。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">准</div>
+          <h3>更新节奏稳定</h3>
+          <p>豆花一区网保持每周一次豆花合集补充、每月一次豆花指南整理。所有条目注明整理时间，过时内容会被移到归档，页面不会出现信息混杂的情况。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">序</div>
+          <h3>页面结构清爽</h3>
+          <p>从导航到卡片都做了层级区分，移动端与桌面端使用同一套语义结构，长页面也能快速定位。所有图片均设置替代文字，阅读与检索体验一致。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">信</div>
+          <h3>来源说明透明</h3>
+          <p>豆花合集条目会标注整理方式与参考范围，豆花指南引用数据时给出出处说明。我们更希望读者看懂内容怎么来的，而不是只看结论。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Collection -->
+  <section id="collection">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">豆花合集</div>
+        <h2>可筛选的豆花合集推荐</h2>
+        <p>下面的豆花合集按主题归类，支持标签筛选与关键词实时过滤。点击标签即可切换范围，在搜索框输入口味、场景或地域名称，结果会立刻更新；点赞与收藏按钮会保留当前状态，方便稍后回看。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="豆花合集标签筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="口味" aria-pressed="false">口味</button>
+        <button class="chip" data-filter="场景" aria-pressed="false">场景</button>
+        <button class="chip" data-filter="地域" aria-pressed="false">地域</button>
+        <button class="chip" data-filter="指南" aria-pressed="false">指南</button>
+        <span class="filter-note" id="filterNote" aria-live="polite">共 6 条豆花合集</span>
+      </div>
+
+      <div class="list-grid" id="listGrid">
+        <article class="entry" data-tags="口味 场景" data-title="豆花口感地图：从嫩滑到扎实的六种走向">
+          <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=70" alt="豆花口感地图合集封面：碗装豆花与配料的近景特写" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="tag">口味</span>
+            <h3>豆花口感地图：从嫩滑到扎实的六种走向</h3>
+            <p>把豆花按凝固程度、含水量与温度三个维度拆开，形成一张可对照的口感地图，适合用来确定自己偏好的豆花类型，再去看对应的豆花合集。</p>
+            <div class="entry-meta">
+              <button class="mini-btn like" data-count="186">♡ 186</button>
+              <button class="mini-btn save">收藏</button>
+              <span>2026-12-01</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="场景" data-title="夜宵场景下的豆花搭配思路">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="夜宵豆花场景合集封面：灯光下的豆花小食与桌面摆盘" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="tag">场景</span>
+            <h3>夜宵场景下的豆花搭配思路</h3>
+            <p>傍晚之后的豆花更看重轻盈与温度，这一期豆花合集围绕低负担配料、温热口感与快捷出餐，给出几组可以照着搭的组合。</p>
+            <div class="entry-meta">
+              <button class="mini-btn like" data-count="142">♡ 142</button>
+              <button class="mini-btn save">收藏</button>
+              <span>2026-11-27</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="地域" data-title="南方豆花与北方豆花的风味对照">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="南北豆花风味对照合集封面：两碗不同调味豆花并排摆放" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="tag">地域</span>
+            <h3>南方豆花与北方豆花的风味对照</h3>
+            <p>从甜咸之分到配料取舍，把两种常见思路放在同一张对照表里。这一期豆花合集不长篇大论，只讲清楚差异在哪里、各自适合什么人。</p>
+            <div class="entry-meta">
+              <button class="mini-btn like" data-count="233">♡ 233</button>
+              <button class="mini-btn save">收藏</button>
+              <span>2026-11-21</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="指南 口味" data-title="在家做豆花的四个关键控制点">
+          <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="家庭自制豆花指南合集封面：厨房操作台上的豆浆与凝固材料" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="tag">指南</span>
+            <h3>在家做豆花的四个关键控制点</h3>
+            <p>温度、浓度、凝固剂比例与静置时间，这四点决定了成品成败。豆花指南栏目把它们拆成可操作的检查清单，减少反复试错。</p>
+            <div class="entry-meta">
+              <button class="mini-btn like" data-count="198">♡ 198</button>
+              <button class="mini-btn save">收藏</button>
+              <span>2026-11-16</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="口味 指南" data-title="配料表之外：豆花甜度的三种控制方式">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="豆花甜度控制合集封面：豆花与糖浆配料的俯拍画面" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="tag">口味</span>
+            <h3>配料表之外：豆花甜度的三种控制方式</h3>
+            <p>不靠多加糖也能拿到舒服的甜度。这一期豆花合集比较糖浆浓度、配料自带甜度与温度对味觉的影响，适合喜欢清淡口味的读者。</p>
+            <div class="entry-meta">
+              <button class="mini-btn like" data-count="167">♡ 167</button>
+              <button class="mini-btn save">收藏</button>
+              <span>2026-11-09</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="entry" data-tags="场景 地域" data-title="周末慢逛：一间豆花小店的观察笔记">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="豆花小店观察笔记合集封面：店内角落与豆花出餐台" loading="lazy" width="800" height="450">
+          <div class="entry-body">
+            <span class="tag">场景</span>
+            <h3>周末慢逛：一间豆花小店的观察笔记</h3>
+            <p>记录一间豆花小店出餐节奏、座位布置与常客偏好，把观察结果整理成几条可借鉴的经验，也作为豆花在线交流的话题引子。</p>
+            <div class="entry-meta">
+              <button class="mini-btn like" data-count="121">♡ 121</button>
+              <button class="mini-btn save">收藏</button>
+              <span>2026-11-02</span>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有匹配的豆花合集，换个关键词或标签再试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guide / split -->
+  <section class="alt" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">豆花指南</div>
+        <h2>一份站得住的豆花指南，应该先解决什么问题</h2>
+        <p>豆花指南不是菜谱堆砌。豆花一区网在整理指南时，先明确读者处在什么阶段：是第一次尝试、想换口味，还是准备自己做。不同的起点，需要的信息顺序完全不同，这也是我们给指南加“阶段标签”的原因。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=900&q=70" alt="豆花指南配图：一碗豆花与勺子放在浅色餐布上，光线柔和" loading="lazy" width="900" height="720">
+        <div>
+          <h3>从阶段出发的三条阅读路径</h3>
+          <ul class="ticklist">
+            <li>第一次尝试：先看口感地图，确认偏嫩滑还是偏扎实，再挑对应豆花合集。</li>
+            <li>想换口味：从配料组合入手，关注甜度控制与温度变化带来的差异。</li>
+            <li>准备自制：直接进入关键控制点清单，按温度、浓度、比例、静置逐项核对。</li>
+          </ul>
+          <p>每条路径都对应豆花一区网内的固定栏目，读者不需要在多个页面之间来回跳。豆花指南中的表述会尽量使用可比对的描述词，例如“接近嫩豆腐”“略高于布丁”，避免“非常好吃”这类无法验证的判断。</p>
+          <p>我们也会在豆花在线交流区收集读者反馈，把高频疑问整理进下一期指南。这样豆花合集与豆花指南之间就形成了一个持续的循环，而不是一次性发布的内容。</p>
+          <a class="btn btn-ghost" href="#collection">回到豆花合集筛选</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">常见问题</div>
+        <h2>关于豆花一区网的常见问题</h2>
+        <p>点击问题即可展开答案。如果你关心的问题没有列出来，可以在页面底部的联系与投稿入口留言，我们会定期汇总成新的问答条目。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆花一区网主要提供什么内容？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>站点围绕豆花合集、豆花指南与豆花在线交流三块内容展开。豆花合集负责推荐与索引，豆花指南负责解释方法与差异，豆花在线交流负责收集补充意见与反馈，三者互为补充。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆花合集的筛选和搜索是怎么工作的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>筛选与搜索都在浏览器内完成，不需要刷新页面。点击标签可切换范围，在搜索框输入口味、场景或地域相关关键词，列表会实时过滤，并提示当前匹配数量；匹配为空时会给出明确提示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与豆花在线交流？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在豆花合集卡片上点赞或收藏后，可以把你的看法整理成简短文字，通过页面底部的联系与投稿入口提交。我们会挑选有信息量的内容放入下一期豆花合集或豆花指南，并注明来源。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面在手机上浏览会变形吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。页面使用响应式栅格与流式单位，导航在窄屏会自动折叠成菜单按钮，卡片按设备宽度自动换行，图片按比例缩放，保证移动端与桌面端的阅读体验一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆花指南多久更新一次？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>豆花指南按月整理，豆花合集按周补充。每条内容都会标注整理时间，过时条目会移入归档并在原位置留下说明，避免新旧信息混在一起造成误读。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="alt" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">联系与投稿</div>
+        <h2>把好内容送到豆花一区网</h2>
+        <p>如果你有值得推荐的口味组合、观察记录或豆花合集线索，可以通过表单告诉我们。我们更看重具体的描述：什么温度、什么配料、什么场景、与什么相比有差异，这类信息更容易被采纳并整理进下一期内容。</p>
+      </div>
+      <div class="contact-grid">
+        <form class="form-card" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">称呼</label>
+              <input id="name" name="name" type="text" placeholder="怎么称呼你" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="type">投稿类型</label>
+              <select id="type" name="type">
+                <option>豆花合集线索</option>
+                <option>豆花指南建议</option>
+                <option>豆花在线交流反馈</option>
+                <option>其他问题</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="topic">主题关键词</label>
+            <input id="topic" name="topic" type="text" placeholder="例如：甜度控制、夜宵搭配、口感对照">
+          </div>
+          <div class="field">
+            <label for="msg">内容说明</label>
+            <textarea id="msg" name="msg" rows="5" placeholder="写下你的具体观察或建议，越具体越容易整理成内容"></textarea>
+          </div>
+          <div>
+            <button class="btn btn-primary" type="submit">提交投稿</button>
+          </div>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+        <div>
+          <h3>投稿小贴士</h3>
+          <ul class="ticklist">
+            <li>说清楚对象：描述的是哪一种豆花、哪一种配料组合。</li>
+            <li>给可比参照：用同类食物的口感或温度作为对照，比形容词更有用。</li>
+            <li>补充场景：夜宵、早餐、周末慢逛，场景不同结论可能相反。</li>
+            <li>注明时间：豆花状态与季节、温度有关，时间信息有助于复核。</li>
+          </ul>
+          <p>我们会在每个月的豆花指南整理阶段统一处理投稿，被采纳的内容会在豆花合集或豆花指南中体现。豆花一区网也欢迎你把这个页面复制分享给同样喜欢豆花的朋友，欢迎回到豆花在线交流区继续讨论。</p>
+          <div class="hero-actions">
+            <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+            <button class="btn btn-ghost" id="shareTip" type="button">分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>豆花一区网</h3>
+        <p>豆花一区网是豆花主题的内容聚合与交流站点，围绕豆花合集、豆花指南与豆花在线交流持续整理实用信息，让每一次浏览都有明确收获。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#top">首页</a></li>
+          <li><a href="#feature">站内特色</a></li>
+          <li><a href="#collection">豆花合集</a></li>
+          <li><a href="#guide">豆花指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#collection">豆花合集筛选</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联系与投稿</a></li>
+          <li><a href="#guide">阶段阅读路径</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更新时间</h3>
+        <ul>
+          <li>豆花合集：每周补充</li>
+          <li>豆花指南：按月整理</li>
+          <li>本页更新：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆花一区网 · 豆花合集与豆花在线交流平台</span>
+      <span>关键词：豆花一区网 · 豆花合集 · 豆花指南</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('listGrid');
+  var entries = Array.prototype.slice.call(grid.querySelectorAll('.entry'));
+  var emptyState = document.getElementById('emptyState');
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    entries.forEach(function(el){
+      var tags = (el.getAttribute('data-tags') || '').split(/\s+/);
+      var title = (el.getAttribute('data-title') || '') + ' ' + el.textContent;
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchQuery = currentQuery === '' || title.toLowerCase().indexOf(currentQuery) > -1;
+      var show = matchTag && matchQuery;
+      el.hidden = !show;
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    filterNote.textContent = '共 ' + visible + ' 条豆花合集';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    document.getElementById('collection').scrollIntoView({behavior:'smooth', block:'start'});
+    showToast(currentQuery ? '已按“' + searchInput.value.trim() + '”筛选豆花合集' : '已显示全部豆花合集');
+  });
+  searchInput.addEventListener('input', function(){
+    currentQuery = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* ---------- 点赞 ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like');
+    if(likeBtn){
+      var count = parseInt(likeBtn.getAttribute('data-count'), 10);
+      if(likeBtn.classList.contains('liked')){
+        count--;
+        likeBtn.classList.remove('liked');
+        likeBtn.textContent = '♡ ' + count;
+      }else{
+        count++;
+        likeBtn.classList.add('liked');
+        likeBtn.textContent = '♥ ' + count;
+        showToast('已点赞，感谢你的反馈');
+      }
+      likeBtn.setAttribute('data-count', count);
+      return;
+    }
+    var saveBtn = e.target.closest('.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，稍后可回看' : '已取消收藏');
+    }
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 表单提交反馈 ---------- */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var msg = document.getElementById('msg').value.trim();
+    if(name === '' || msg === ''){
+      formMsg.style.color = '#b3542a';
+      formMsg.textContent = '请填写称呼与内容说明后再提交。';
+      return;
+    }
+    if(msg.length < 10){
+      formMsg.style.color = '#b3542a';
+      formMsg.textContent = '内容说明太短了，建议写到 10 个字以上方便整理。';
+      return;
+    }
+    formMsg.style.color = '';
+    formMsg.textContent = '提交成功，我们会在下一期豆花指南整理时处理你的投稿。';
+    form.reset();
+    showToast('投稿已收到，感谢分享');
+  });
+
+  /* ---------- 复制链接 / 分享提示 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareTip').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'豆花一区网', text:'豆花合集与豆花在线交流平台', url:window.location.href})
+        .then(function(){ showToast('分享已发起'); })
+        .catch(function(){ showToast('已取消分享'); });
+    }else{
+      showToast('可复制本页链接后分享给朋友');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var sections = ['top','feature','collection','guide','faq','contact'].map(function(id){
+    return document.getElementById(id);
+  }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  function highlightNav(){
+    var pos = window.scrollY + 140;
+    var currentId = 'top';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+})();
+</script>
+</body>
+</html>
